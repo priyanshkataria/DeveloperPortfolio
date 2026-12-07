@@ -1,0 +1,24 @@
+======================================
+       SYSTEM INFORMATION REPORT
+======================================
+Name: Priyansh Kataria
+Roll Number: 2601420025
+Date: Mon Dec  7 19:20:09 UTC 2026
+
+CPU INFORMATION
+CPU Model: 13th Gen Intel(R) Core(TM) i5-1335U
+Number of Cores: 6
+
+MEMORY INFORMATION
+Total Memory: 7.6Gi
+Used Memory: 533Mi
+
+TOP 3 PROCESSES BY CPU USAGE
+PID      COMMAND                   %CPU
+      1 systemd          0.0
+      2 init-systemd(Ub  0.0
+      6 init             0.0
+
+======================================
+Report generated successfully.
+======================================
